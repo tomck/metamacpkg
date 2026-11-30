@@ -1,7 +1,7 @@
 # metamacpkg migration report
 
 ## Homebrew formulae -> MacPorts ports
-8742 source packages: 3618 confident, 50 near-hit, 1905 need review, 3169 missing.
+8752 source packages: 3618 confident, 50 near-hit, 1905 need review, 3179 missing.
 
 <details><summary>Near-hit suggestions (50)</summary>
 
@@ -17,27 +17,27 @@
 - `faiss` -> `py310-faiss` (nearest same-program port: 1.16.0 vs py310-faiss 1.7.3 (same major, port older); siblings: py39-faiss, py38-faiss, py37-faiss)
 - `faker` -> `py314-Faker` (nearest same-program port: 40.63.0 vs py314-Faker 40.43.0 (same major, port older); siblings: py313-Faker, py312-Faker, py311-Faker, py310-Faker, py-Faker, py39-Faker)
 - `fastapi` -> `py314-fastapi` (nearest same-program port: 0.165.0 vs py314-fastapi 0.136.3 (same major, port older); siblings: py313-fastapi, py312-fastapi, py311-fastapi, py310-fastapi, py-fastapi, py39-fastapi, py38-fastapi, py37-fastapi)
-- `flexget` -> `py-FlexGet` (nearest same-program port: 3.22.13 vs py-FlexGet 1.2.183 (2 majors older))
+- `flexget` -> `py-FlexGet` (nearest same-program port: 3.22.14 vs py-FlexGet 1.2.183 (2 majors older))
 - `flit` -> `py313-flit` (nearest same-program port: 4.2.0 vs py313-flit 3.9.0 (1 major older); siblings: py312-flit, py311-flit, py310-flit, py39-flit, py38-flit, py37-flit, py-flit)
 - `fypp` -> `py311-fypp` (nearest same-program port: 3.3 vs py311-fypp 3.2 (same major, port older); siblings: py310-fypp, py39-fypp, py-fypp)
 - `honcho` -> `py310-honcho` (nearest same-program port: 2.0.0 vs py310-honcho 1.1.0 (1 major older); siblings: py39-honcho, py38-honcho, py37-honcho, py-honcho, py36-honcho, py35-honcho)
 - `httpx2` -> `py315-httpx2` (nearest same-program port: 2.16.2 vs py315-httpx2 2.16.2 (same major, port older); siblings: py314-httpx2, py313-httpx2, py312-httpx2, py311-httpx2, py-httpx2, py310-httpx2)
 - `hy` -> `py314-hy` (nearest same-program port: 1.3.1 vs py314-hy 1.3.1 (same major, port older); siblings: py313-hy, py312-hy, py311-hy, py310-hy, py-hy, py39-hy, py38-hy)
-- `ipython` -> `py315-ipython` (nearest same-program port: 9.18.1 vs py315-ipython 8.31.0 (1 major older); siblings: py314-ipython, py313-ipython, py312-ipython, py311-ipython, py310-ipython, py-ipython, py39-ipython, py38-ipython)
+- `ipython` -> `py315-ipython` (nearest same-program port: 9.19.1 vs py315-ipython 8.31.0 (1 major older); siblings: py314-ipython, py313-ipython, py312-ipython, py311-ipython, py310-ipython, py-ipython, py39-ipython, py38-ipython)
 - `isort` -> `py315-isort` (nearest same-program port: 9.0.2 vs py315-isort 9.0.2 (same major, port older); siblings: py314-isort, py313-isort, py312-isort, py311-isort, py310-isort, py-isort)
 - `jsbeautifier` -> `py313-jsbeautifier` (nearest same-program port: 2.0.3 vs py313-jsbeautifier 1.15.4 (1 major older); siblings: py-jsbeautifier, py312-jsbeautifier, py38-jsbeautifier, py37-jsbeautifier)
 - `jupytext` -> `py312-jupytext` (nearest same-program port: 1.19.7 vs py312-jupytext 1.16.1 (same major, port older); siblings: py311-jupytext, py310-jupytext, py39-jupytext, py38-jupytext, py-jupytext, py37-jupytext, py36-jupytext)
 - `libgda` -> `libgda5` (nearest same-program port: 6.0.0 vs libgda5 5.2.10 (1 major older))
 - `mpi4py` -> `py314-mpi4py` (nearest same-program port: 4.1.2 vs py314-mpi4py 4.1.1 (same major, port older); siblings: py313-mpi4py, py312-mpi4py, py311-mpi4py, py310-mpi4py, py39-mpi4py, py-mpi4py)
-- `netaddr` -> `py314-netaddr` (nearest same-program port: 1.3.0 vs py314-netaddr 1.3.0 (same major, port older); siblings: py313-netaddr, py312-netaddr, py311-netaddr, py310-netaddr, py39-netaddr, py38-netaddr, py-netaddr)
+- `netaddr` -> `py315-netaddr` (nearest same-program port: 1.3.0 vs py315-netaddr 1.3.0 (same major, port older); siblings: py314-netaddr, py313-netaddr, py312-netaddr, py311-netaddr, py310-netaddr, py39-netaddr, py38-netaddr, py-netaddr)
 - `networkit` -> `py313-networkit` (nearest same-program port: 11.3 vs py313-networkit 11.2 (same major, port older); siblings: py312-networkit, py311-networkit, py310-networkit, py-networkit)
 - `nip4` -> `nip2` (nearest same-program port: 9.1.5 vs nip2 8.9.1 (1 major older))
 - `nodeenv` -> `py315-nodeenv` (nearest same-program port: 1.12.0 vs py315-nodeenv 1.12.0 (same major, port older); siblings: py314-nodeenv, py313-nodeenv, py312-nodeenv, py311-nodeenv, py-nodeenv, py310-nodeenv, py39-nodeenv)
-- `openstackclient` -> `py314-openstackclient` (nearest same-program port: 10.5.0 vs py314-openstackclient 10.5.0 (same major, port older); siblings: py313-openstackclient, py312-openstackclient, py311-openstackclient, py-openstackclient)
+- `openstackclient` -> `py314-openstackclient` (nearest same-program port: 10.6.0 vs py314-openstackclient 10.5.0 (same major, port older); siblings: py313-openstackclient, py312-openstackclient, py311-openstackclient, py-openstackclient)
 - `pan` -> `pan2` (nearest same-program port: 0.165 vs pan2 0.161 (same major, port older))
 - `pillow` -> `py315-Pillow` (nearest same-program port: 13.0.0 vs py315-Pillow 13.0.0 (same major, port older); siblings: py314-Pillow, py313-Pillow, py312-Pillow, py311-Pillow, py-Pillow)
 - `py3cairo` -> `py315-cairo` (nearest same-program port: 1.29.2 vs py315-cairo 1.29.2 (same major, port older); siblings: py314-cairo, py313-cairo, py312-cairo, py311-cairo, py310-cairo, py-cairo, py39-cairo, py38-cairo, py37-cairo, py36-cairo, py35-cairo)
-- `pydantic` -> `py315-pydantic` (nearest same-program port: 2.14.4 vs py315-pydantic 2.13.5 (same major, port older); siblings: py314-pydantic, py313-pydantic, py312-pydantic, py311-pydantic, py310-pydantic, py-pydantic, py39-pydantic, py38-pydantic, py37-pydantic)
+- `pydantic` -> `py315-pydantic` (nearest same-program port: 2.14.4 vs py315-pydantic 2.14.4 (same major, port older); siblings: py314-pydantic, py313-pydantic, py312-pydantic, py311-pydantic, py310-pydantic, py-pydantic, py39-pydantic, py38-pydantic, py37-pydantic)
 - `pypy3.11` -> `pypy38` (nearest same-program port: 8.0.1 vs pypy38 7.3.9 (1 major older); siblings: pypy37, pypy36)
 - `pyqt-builder` -> `py315-pyqt-builder` (nearest same-program port: 1.21.0 vs py315-pyqt-builder 1.21.0 (same major, port older); siblings: py314-pyqt-builder, py313-pyqt-builder, py312-pyqt-builder, py311-pyqt-builder, py310-pyqt-builder, py-pyqt-builder, py39-pyqt-builder, py38-pyqt-builder, py37-pyqt-builder, py36-pyqt-builder, py35-pyqt-builder)
 - `pyside` -> `py314-pyside6` (nearest same-program port: 6.12.0 vs py314-pyside6 6.12.0 (same major, port older); siblings: py313-pyside6, py312-pyside6, py311-pyside6, py310-pyside6, py-pyside6, py39-pyside6)
@@ -48,17 +48,17 @@
 - `rpds-py` -> `py315-rpds-py` (nearest same-program port: 2026.9.1 vs py315-rpds-py 2026.6.3 (same major, port older); siblings: py314-rpds-py, py313-rpds-py, py312-rpds-py, py311-rpds-py, py-rpds-py)
 - `sip` -> `py315-sip` (nearest same-program port: 6.17.3 vs py315-sip 6.17.3 (same major, port older); siblings: py314-sip, py313-sip, py312-sip, py311-sip, py310-sip, py-sip, py39-sip, py38-sip, py37-sip, py36-sip)
 - `sqlparse` -> `py314-sqlparse` (nearest same-program port: 0.6.1 vs py314-sqlparse 0.5.3 (same major, port older); siblings: py313-sqlparse, py312-sqlparse, py311-sqlparse, py310-sqlparse, py39-sqlparse, py38-sqlparse, py-sqlparse, py37-sqlparse, py36-sqlparse, py35-sqlparse)
-- `tmuxp` -> `py314-tmuxp` (nearest same-program port: 1.79.0 vs py314-tmuxp 1.74.0 (same major, port older); siblings: py313-tmuxp, py312-tmuxp, py311-tmuxp, py310-tmuxp, py-tmuxp, py39-tmuxp, py38-tmuxp, py37-tmuxp, py36-tmuxp)
+- `tmuxp` -> `py314-tmuxp` (nearest same-program port: 1.84.0 vs py314-tmuxp 1.74.0 (same major, port older); siblings: py313-tmuxp, py312-tmuxp, py311-tmuxp, py310-tmuxp, py-tmuxp, py39-tmuxp, py38-tmuxp, py37-tmuxp, py36-tmuxp)
 - `torchvision` -> `py314-torchvision` (nearest same-program port: 0.29.2 vs py314-torchvision 0.25.0 (same major, port older); siblings: py313-torchvision, py312-torchvision, py311-torchvision, py310-torchvision, py-torchvision, py39-torchvision, py38-torchvision, py37-torchvision)
-- `tox` -> `py315-tox` (nearest same-program port: 4.67.15 vs py315-tox 4.67.15 (same major, port older); siblings: py314-tox, py313-tox, py312-tox, py311-tox, py-tox, py310-tox, py39-tox, py38-tox)
+- `tox` -> `py315-tox` (nearest same-program port: 4.67.17 vs py315-tox 4.67.15 (same major, port older); siblings: py314-tox, py313-tox, py312-tox, py311-tox, py-tox, py310-tox, py39-tox, py38-tox)
 - `uade` -> `uade2` (nearest same-program port: 3.05 vs uade2 2.13 (1 major older))
 - `uftp` -> `uftp3` (nearest same-program port: 5.0.4 vs uftp3 3.7.2 (2 majors older))
-- `uvicorn` -> `py314-uvicorn` (nearest same-program port: 0.54.0 vs py314-uvicorn 0.54.0 (same major, port older); siblings: py313-uvicorn, py312-uvicorn, py311-uvicorn, py310-uvicorn, py-uvicorn, py39-uvicorn, py38-uvicorn)
+- `uvicorn` -> `py315-uvicorn` (nearest same-program port: 0.55.0 vs py315-uvicorn 0.54.0 (same major, port older); siblings: py314-uvicorn, py313-uvicorn, py312-uvicorn, py311-uvicorn, py310-uvicorn, py-uvicorn, py39-uvicorn, py38-uvicorn)
 - `vte3` -> `vte` (nearest same-program port: 0.84.1 vs vte 0.82.3 (same major, port older))
 
 </details>
 
-<details><summary>Missing in macports (3169)</summary>
+<details><summary>Missing in macports (3179)</summary>
 
 - `abi-dumper`
 - `abi3audit`
@@ -90,6 +90,8 @@
 - `aftman`
 - `agda`
 - `agedu`
+- `agent-deck`
+- `agrum`
 - `ahcpd`
 - `ahoy`
 - `aiac`
@@ -258,14 +260,12 @@
 - `aws2-wrap`
 - `awscli-local`
 - `awsdac`
-- `awsume`
-- `awww`
-- ... and 2969 more (see mappings/brew-formula-to-macports.csv)
+- ... and 2979 more (see mappings/brew-formula-to-macports.csv)
 
 </details>
 
 ## Homebrew casks -> MacPorts ports
-7849 source packages: 347 confident, 3 near-hit, 1130 need review, 6369 missing.
+7867 source packages: 350 confident, 3 near-hit, 1131 need review, 6383 missing.
 
 <details><summary>Near-hit suggestions (3)</summary>
 
@@ -275,7 +275,7 @@
 
 </details>
 
-<details><summary>Missing in macports (6369)</summary>
+<details><summary>Missing in macports (6383)</summary>
 
 - `0-ad`
 - `115browser`
@@ -438,6 +438,7 @@
 - `ankerwork`
 - `anki`
 - `anomaly-hex`
+- `anomaly-spaceman`
 - `another-redis-desktop-manager`
 - `antconc`
 - `anybar`
@@ -476,20 +477,18 @@
 - `appvolume`
 - `appzapper`
 - `aptakube`
-- `aptible`
-- ... and 6169 more (see mappings/brew-cask-to-macports.csv)
+- ... and 6183 more (see mappings/brew-cask-to-macports.csv)
 
 </details>
 
 ## Homebrew formulae -> Fink packages
-8742 source packages: 1177 confident, 37 near-hit, 1446 need review, 6082 missing.
+8752 source packages: 1176 confident, 36 near-hit, 1448 need review, 6092 missing.
 
-<details><summary>Near-hit suggestions (37)</summary>
+<details><summary>Near-hit suggestions (36)</summary>
 
 - `allegro` -> `allegro4` (nearest same-program port: 5.2.11.3 vs allegro4 4.4.1.1 (1 major older))
 - `aqbanking` -> `aqbanking33` (nearest same-program port: 6.9.2 vs aqbanking33 5.0.23 (1 major older))
 - `audacious` -> `audacious2` (nearest same-program port: 4.6.2 vs audacious2 2.2 (2 majors older))
-- `botan@2` -> `botan1.10` (nearest same-program port: 2.19.5 vs botan1.10 1.10.17 (1 major older))
 - `g2` -> `g95` (nearest same-program port: 1.1 vs g95 0.91 (1 major older))
 - `gpgme` -> `gpgme11` (nearest same-program port: 2.3.1 vs gpgme11 1.1.8 (1 major older))
 - `gtk+3` -> `gtk+2` (nearest same-program port: 3.24.52 vs gtk+2 2.18.9 (1 major older))
@@ -526,7 +525,7 @@
 
 </details>
 
-<details><summary>Missing in fink (6082)</summary>
+<details><summary>Missing in fink (6092)</summary>
 
 - `aamath`
 - `ab-av1`
@@ -583,9 +582,11 @@
 - `age-plugin-se`
 - `age-plugin-yubikey`
 - `agent-browser`
+- `agent-deck`
 - `agent-desktop`
 - `agent-manager`
 - `agg`
+- `agrum`
 - `aha`
 - `ahcpd`
 - `ahoy`
@@ -726,16 +727,14 @@
 - `arjun`
 - `arkade`
 - `arm-linux-gnueabihf-binutils`
-- `arm-optimized-routines`
-- `armadillo`
-- ... and 5882 more (see mappings/brew-formula-to-fink.csv)
+- ... and 5892 more (see mappings/brew-formula-to-fink.csv)
 
 </details>
 
 ## Homebrew casks -> Fink packages
-7849 source packages: 90 confident, 0 near-hit, 504 need review, 7255 missing.
+7867 source packages: 90 confident, 0 near-hit, 504 need review, 7273 missing.
 
-<details><summary>Missing in fink (7255)</summary>
+<details><summary>Missing in fink (7273)</summary>
 
 - `0-ad`
 - `010-editor`
@@ -922,6 +921,7 @@
 - `android-studio-preview@canary`
 - `androidtool`
 - `angry-ip-scanner`
+- `anicraft`
 - `anka-build-cloud-controller`
 - `anka-build-cloud-registry`
 - `anka-virtualization`
@@ -930,19 +930,18 @@
 - `anki`
 - `annotate`
 - `anomaly-hex`
+- `anomaly-spaceman`
 - `another-redis-desktop-manager`
 - `antconc`
 - `antigravity`
 - `antigravity-cli`
 - `antigravity-ide`
-- `antinote`
-- `anybar`
-- ... and 7055 more (see mappings/brew-cask-to-fink.csv)
+- ... and 7073 more (see mappings/brew-cask-to-fink.csv)
 
 </details>
 
 ## MacPorts ports -> Fink packages
-54046 source packages: 3089 confident, 62 near-hit, 5746 need review, 45149 missing.
+54101 source packages: 3089 confident, 62 near-hit, 5747 need review, 45203 missing.
 
 <details><summary>Near-hit suggestions (62)</summary>
 
@@ -964,7 +963,7 @@
 - `gtkmm4` -> `gtkmm2` (nearest same-program port: 4.22.0 vs gtkmm2 2.2.12 (2 majors older))
 - `gtksourceview-sharp2` -> `gtksourceview-sharp` (nearest same-program port: 0.12 vs gtksourceview-sharp 2.0 (2 majors newer))
 - `guile-3.0` -> `guile20` (nearest same-program port: 3.0.10 vs guile20 2.0.14 (1 major older))
-- `gwenhywfar5` -> `gwenhywfar47` (nearest same-program port: 5.14.3 vs gwenhywfar47 3.8.2 (2 majors older))
+- `gwenhywfar5` -> `gwenhywfar47` (nearest same-program port: 5.14.4 vs gwenhywfar47 3.8.2 (2 majors older))
 - `kdeartwork` -> `kdeartwork3` (nearest same-program port: 4.14.3 vs kdeartwork3 3.5.10 (1 major older))
 - `kdeedu4` -> `kdeedu3` (nearest same-program port: 4.14.3 vs kdeedu3 3.5.10 (1 major older))
 - `kdegraphics4` -> `kdegraphics3` (nearest same-program port: 4.14.3 vs kdegraphics3 3.5.10 (1 major older))
@@ -1011,7 +1010,7 @@
 
 </details>
 
-<details><summary>Missing in fink (45149)</summary>
+<details><summary>Missing in fink (45203)</summary>
 
 - `1password-cli`
 - `2048.c`
@@ -1213,12 +1212,12 @@
 - `OpenCSG`
 - `OpenCoarrays`
 - `OpenIPMI`
-- ... and 44949 more (see mappings/macports-to-fink.csv)
+- ... and 45003 more (see mappings/macports-to-fink.csv)
 
 </details>
 
 ## Fink packages -> MacPorts ports
-10241 source packages: 2060 confident, 108 near-hit, 2545 need review, 5528 missing.
+10241 source packages: 2058 confident, 108 near-hit, 2546 need review, 5529 missing.
 
 <details><summary>Near-hit suggestions (108)</summary>
 
@@ -1252,7 +1251,7 @@
 - `gtksourceview-sharp` -> `gtksourceview-sharp2` (nearest same-program port: 2.0 vs gtksourceview-sharp2 0.12 (2 majors older))
 - `gtksourceviewmm` -> `gtksourceviewmm2` (nearest same-program port: 2.2.0 vs gtksourceviewmm2 2.10.3 (same major, port newer))
 - `guile16` -> `guile-3.0` (nearest same-program port: 1.6.7 vs guile-3.0 3.0.10 (2 majors newer))
-- `gwenhywfar47` -> `gwenhywfar5` (nearest same-program port: 3.8.2 vs gwenhywfar5 5.14.3 (2 majors newer))
+- `gwenhywfar47` -> `gwenhywfar5` (nearest same-program port: 3.8.2 vs gwenhywfar5 5.14.4 (2 majors newer))
 - `gwenhywfar60` -> `gwenhywfar4` (nearest same-program port: 4.3.2 vs gwenhywfar4 4.20.2 (same major, port newer))
 - `hdf` -> `hdf4` (nearest same-program port: 4.2r4 vs hdf4 4.2.15 (same major, port newer))
 - `kdeadmin3` -> `kdeadmin` (nearest same-program port: 3.5.10 vs kdeadmin 4.14.3 (1 major newer))
@@ -1333,7 +1332,7 @@
 
 </details>
 
-<details><summary>Missing in macports (5528)</summary>
+<details><summary>Missing in macports (5529)</summary>
 
 - `0verkill`
 - `2mandvd`
@@ -1535,7 +1534,7 @@
 - `beediff`
 - `beediff-aqua`
 - `beep-media-player`
-- ... and 5328 more (see mappings/fink-to-macports.csv)
+- ... and 5329 more (see mappings/fink-to-macports.csv)
 
 </details>
 
@@ -2209,7 +2208,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `esniper` (homebrew/formula -> esniper): sourceforge.net vs esniper.sourceforge.net
 - `esound` (macports/port -> esound): web.archive.org vs gnome.org
 - `esound` (fink/package -> esound): gnome.org vs web.archive.org
-- `espresso` (homebrew/cask -> espresso): espressoapp.com vs embedded.eecs.berkeley.edu
+- `espresso` (homebrew/cask -> espresso): ixian.au vs embedded.eecs.berkeley.edu
 - `esptool` (homebrew/formula -> esptool): docs.espressif.com vs github.com
 - `et` (homebrew/formula -> et): mistertea.github.io vs github.com
 - `eterm` (fink/package -> Eterm): eterm.org vs web.archive.org
@@ -2307,7 +2306,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `fping` (homebrew/formula -> fping): fping.org vs fping.com
 - `fping` (macports/port -> fping): fping.org vs fping.com
 - `fping` (fink/package -> fping): fping.com vs fping.org
-- `fpp` (homebrew/formula -> fpp): facebook.github.io vs netlib.org
+- `fpp` (homebrew/formula -> fpp): meta.github.io vs netlib.org
 - `fprobe` (homebrew/formula -> fprobe): sourceforge.net vs fprobe.sourceforge.net
 - `freecad` (homebrew/cask -> freecad): freecad.org vs freecadweb.org
 - `freeciv` (homebrew/formula -> freeciv): freeciv.org vs github.com
@@ -3086,6 +3085,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `libkexiv2` (fink/package -> libkexiv2): extragear.kde.org vs kde.org
 - `libkipi` (macports/port -> libkipi): kde.org vs extragear.kde.org
 - `libkipi` (fink/package -> libkipi): extragear.kde.org vs kde.org
+- `liblinear` (homebrew/formula -> liblinear): github.com vs csie.ntu.edu.tw
 - `liblouis` (homebrew/formula -> liblouis): liblouis.io vs code.google.com
 - `liblouis` (homebrew/formula -> liblouis): liblouis.io vs liblouis.googlecode.com
 - `liblouis` (macports/port -> liblouis): code.google.com vs liblouis.googlecode.com
@@ -3243,9 +3243,10 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `libxklavier` (macports/port -> libxklavier16): freedesktop.org vs gnome.org
 - `libxml` (macports/port -> libxml): xmlsoft.org vs gnome.org
 - `libxml` (fink/package -> libxml): gnome.org vs xmlsoft.org
-- `libxml++` (homebrew/formula -> libxml): libxmlplusplus.sourceforge.net vs xmlsoft.org
-- `libxml++` (homebrew/formula -> libxml): libxmlplusplus.sourceforge.net vs gnome.org
+- `libxml++` (homebrew/formula -> libxml): libxmlplusplus.github.io vs xmlsoft.org
+- `libxml++` (homebrew/formula -> libxml): libxmlplusplus.github.io vs gnome.org
 - `libxml++2` (fink/package -> libxml2): libxmlplusplus.sourceforge.net vs gitlab.gnome.org
+- `libxml++@2` (homebrew/formula -> libxml2): libxmlplusplus.github.io vs gitlab.gnome.org
 - `libxml2` (homebrew/formula -> libxml2): gitlab.gnome.org vs xmlsoft.org
 - `libxml2` (macports/port -> libxml2): gitlab.gnome.org vs xmlsoft.org
 - `libxml2` (fink/package -> libxml2): xmlsoft.org vs gitlab.gnome.org
@@ -3337,6 +3338,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `mallet` (homebrew/formula -> mallet): mimno.github.io vs mallet.cs.umass.edu
 - `man-db` (homebrew/formula -> man-db): man-db.gitlab.io vs man-db.nongnu.org
 - `man2html` (homebrew/formula -> man2html): savannah.nongnu.org vs oac.uci.edu
+- `materialcraft` (homebrew/cask -> materialcraft): getartcraft.com vs github.com
 - `mathomatic` (macports/port -> mathomatic): web.archive.org vs mathomatic.orgserve.de
 - `mathomatic` (fink/package -> mathomatic): mathomatic.orgserve.de vs web.archive.org
 - `maxima` (homebrew/formula -> maxima): maxima.sourceforge.io vs maxima.sourceforge.net
@@ -3995,7 +3997,6 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `robodoc` (homebrew/formula -> robodoc): github.com vs xs4all.nl
 - `rofi` (homebrew/formula -> rofi): davatorium.github.io vs github.com
 - `rogue` (homebrew/formula -> rogue): sourceforge.net vs rogue.rogueforge.net
-- `root` (homebrew/formula -> root6): root.cern vs root.cern.ch
 - `rpg-cli` (homebrew/formula -> rpg-cli): olano.dev vs github.com
 - `rpl` (homebrew/formula -> rpl): github.com vs laffeycomputer.com
 - `rpl` (homebrew/formula -> rpl): github.com vs laffeycomputer.com
@@ -4502,9 +4503,9 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `watch` (homebrew/formula -> watch): gitlab.com vs procps.sourceforge.net
 - `watch` (macports/port -> watch): gitlab.com vs procps.sourceforge.net
 - `watch` (fink/package -> watch): procps.sourceforge.net vs gitlab.com
-- `watchman` (homebrew/formula -> watchman): facebook.github.io vs github.com
-- `watchman` (homebrew/formula -> watchman): facebook.github.io vs github.com
-- `watson` (homebrew/formula -> watson): jazzband.github.io vs tailordev.github.io
+- `watchman` (homebrew/formula -> watchman): meta.github.io vs github.com
+- `watchman` (homebrew/formula -> watchman): meta.github.io vs github.com
+- `watson` (homebrew/formula -> watson): jmaupetit.github.io vs tailordev.github.io
 - `wayland` (homebrew/formula -> wayland): wayland.freedesktop.org vs github.com
 - `wayland-protocols` (homebrew/formula -> wayland-protocols): wayland.freedesktop.org vs gitlab.freedesktop.org
 - `wcalc` (macports/port -> wcalc): wcalc.sourceforge.net vs w-calc.sourceforge.net
@@ -4527,6 +4528,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `wmcalclock` (macports/port -> wmcalclock): jmpacquet.free.fr vs nis-www.lanl.gov
 - `wmcalclock` (fink/package -> wmcalclock): nis-www.lanl.gov vs jmpacquet.free.fr
 - `wmctrl` (homebrew/formula -> wmctrl): packages.debian.org vs sweb.cz
+- `wrangler` (homebrew/formula -> wrangler): developers.cloudflare.com vs workers.cloudflare.com
 - `wren-cli` (homebrew/formula -> wren-cli): github.com vs wren.io
 - `writerperfect` (homebrew/formula -> writerperfect): sourceforge.net vs libwpd.sourceforge.net
 - `wtf` (homebrew/formula -> wtf): sourceforge.net vs cvsweb.netbsd.org
@@ -4687,7 +4689,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `zsh` (homebrew/formula -> zsh): zsh.org vs zsh.sunsite.dk
 - `zsh` (macports/port -> zsh): zsh.org vs zsh.sunsite.dk
 - `zsh` (fink/package -> zsh): zsh.sunsite.dk vs zsh.org
-- `zstd` (homebrew/formula -> zstd): facebook.github.io vs github.com
+- `zstd` (homebrew/formula -> zstd): meta.github.io vs github.com
 - `zvbi` (homebrew/formula -> zvbi): github.com vs zapping.sourceforge.net
 
-3142 rows to review.
+3145 rows to review.
