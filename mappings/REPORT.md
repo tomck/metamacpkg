@@ -1,46 +1,45 @@
 # metamacpkg migration report
 
 ## Homebrew formulae -> MacPorts ports
-8752 source packages: 3618 confident, 50 near-hit, 1905 need review, 3179 missing.
+8766 source packages: 3621 confident, 50 near-hit, 1904 need review, 3191 missing.
 
 <details><summary>Near-hit suggestions (50)</summary>
 
 - `ansible@12` -> `py313-ansible` (nearest same-program port: 12.3.0 vs py313-ansible 13.0.0 (1 major newer); siblings: py312-ansible, py311-ansible, py310-ansible)
 - `ansible@13` -> `py314-ansible` (nearest same-program port: 13.8.0 vs py314-ansible 13.0.0 (same major, port older); siblings: py313-ansible, py312-ansible, py311-ansible, py310-ansible)
-- `ansible@9` -> `py39-ansible` (nearest same-program port: 9.13.0 vs py39-ansible 11.1.0 (2 majors newer))
 - `beancount` -> `py314-beancount` (nearest same-program port: 3.2.3 vs py314-beancount 3.2.0 (same major, port older); siblings: py313-beancount, py312-beancount, py311-beancount, py310-beancount, py-beancount)
 - `certifi` -> `py315-certifi` (nearest same-program port: 2026.11.20 vs py315-certifi 2026.10.19 (same major, port older); siblings: py314-certifi, py313-certifi, py312-certifi, py311-certifi, py310-certifi, py-certifi, py39-certifi, py38-certifi, py37-certifi)
 - `cffi` -> `py315-cffi` (nearest same-program port: 2.1.1 vs py315-cffi 2.1.1 (same major, port older); siblings: py314-cffi, py313-cffi, py312-cffi, py311-cffi, py310-cffi, py-cffi, py39-cffi)
 - `chardet` -> `py315-chardet` (nearest same-program port: 7.7.0 vs py315-chardet 7.7.0 (same major, port older); siblings: py314-chardet, py313-chardet, py312-chardet, py311-chardet, py310-chardet, py-chardet)
-- `cryptography` -> `py315-cryptography` (nearest same-program port: 50.0.2 vs py315-cryptography 48.0.0 (2 majors older); siblings: py314-cryptography, py313-cryptography, py312-cryptography, py311-cryptography, py310-cryptography, py-cryptography)
-- `eye-d3` -> `py314-eyed3` (nearest same-program port: 0.9.9 vs py314-eyed3 0.9.9 (same major, port older); siblings: py313-eyed3, py-eyed3, py39-eyed3, py38-eyed3, py37-eyed3)
-- `faiss` -> `py310-faiss` (nearest same-program port: 1.16.0 vs py310-faiss 1.7.3 (same major, port older); siblings: py39-faiss, py38-faiss, py37-faiss)
-- `faker` -> `py314-Faker` (nearest same-program port: 40.63.0 vs py314-Faker 40.43.0 (same major, port older); siblings: py313-Faker, py312-Faker, py311-Faker, py310-Faker, py-Faker, py39-Faker)
-- `fastapi` -> `py314-fastapi` (nearest same-program port: 0.165.0 vs py314-fastapi 0.136.3 (same major, port older); siblings: py313-fastapi, py312-fastapi, py311-fastapi, py310-fastapi, py-fastapi, py39-fastapi, py38-fastapi, py37-fastapi)
-- `flexget` -> `py-FlexGet` (nearest same-program port: 3.22.14 vs py-FlexGet 1.2.183 (2 majors older))
+- `eye-d3` -> `py314-eyed3` (nearest same-program port: 0.9.10 vs py314-eyed3 0.9.9 (same major, port older); siblings: py313-eyed3, py-eyed3, py39-eyed3, py38-eyed3, py37-eyed3)
+- `faiss` -> `py310-faiss` (nearest same-program port: 1.16.1 vs py310-faiss 1.7.3 (same major, port older); siblings: py39-faiss, py38-faiss, py37-faiss)
+- `faker` -> `py314-Faker` (nearest same-program port: 40.69.0 vs py314-Faker 40.43.0 (same major, port older); siblings: py313-Faker, py312-Faker, py311-Faker, py310-Faker, py-Faker, py39-Faker)
+- `fastapi` -> `py314-fastapi` (nearest same-program port: 0.165.2 vs py314-fastapi 0.136.3 (same major, port older); siblings: py313-fastapi, py312-fastapi, py311-fastapi, py310-fastapi, py-fastapi, py39-fastapi, py38-fastapi, py37-fastapi)
+- `flexget` -> `py-FlexGet` (nearest same-program port: 3.22.17 vs py-FlexGet 1.2.183 (2 majors older))
 - `flit` -> `py313-flit` (nearest same-program port: 4.2.0 vs py313-flit 3.9.0 (1 major older); siblings: py312-flit, py311-flit, py310-flit, py39-flit, py38-flit, py37-flit, py-flit)
 - `fypp` -> `py311-fypp` (nearest same-program port: 3.3 vs py311-fypp 3.2 (same major, port older); siblings: py310-fypp, py39-fypp, py-fypp)
+- `graph-tool` -> `py314-graph-tool` (nearest same-program port: 4.2 vs py314-graph-tool 3.9 (1 major older); siblings: py313-graph-tool, py-graph-tool)
 - `honcho` -> `py310-honcho` (nearest same-program port: 2.0.0 vs py310-honcho 1.1.0 (1 major older); siblings: py39-honcho, py38-honcho, py37-honcho, py-honcho, py36-honcho, py35-honcho)
-- `httpx2` -> `py315-httpx2` (nearest same-program port: 2.16.2 vs py315-httpx2 2.16.2 (same major, port older); siblings: py314-httpx2, py313-httpx2, py312-httpx2, py311-httpx2, py-httpx2, py310-httpx2)
+- `httpx2` -> `py315-httpx2` (nearest same-program port: 2.18.0 vs py315-httpx2 2.18.0 (same major, port older); siblings: py314-httpx2, py313-httpx2, py312-httpx2, py311-httpx2, py-httpx2, py310-httpx2)
 - `hy` -> `py314-hy` (nearest same-program port: 1.3.1 vs py314-hy 1.3.1 (same major, port older); siblings: py313-hy, py312-hy, py311-hy, py310-hy, py-hy, py39-hy, py38-hy)
 - `ipython` -> `py315-ipython` (nearest same-program port: 9.19.1 vs py315-ipython 8.31.0 (1 major older); siblings: py314-ipython, py313-ipython, py312-ipython, py311-ipython, py310-ipython, py-ipython, py39-ipython, py38-ipython)
 - `isort` -> `py315-isort` (nearest same-program port: 9.0.2 vs py315-isort 9.0.2 (same major, port older); siblings: py314-isort, py313-isort, py312-isort, py311-isort, py310-isort, py-isort)
 - `jsbeautifier` -> `py313-jsbeautifier` (nearest same-program port: 2.0.3 vs py313-jsbeautifier 1.15.4 (1 major older); siblings: py-jsbeautifier, py312-jsbeautifier, py38-jsbeautifier, py37-jsbeautifier)
 - `jupytext` -> `py312-jupytext` (nearest same-program port: 1.19.7 vs py312-jupytext 1.16.1 (same major, port older); siblings: py311-jupytext, py310-jupytext, py39-jupytext, py38-jupytext, py-jupytext, py37-jupytext, py36-jupytext)
 - `libgda` -> `libgda5` (nearest same-program port: 6.0.0 vs libgda5 5.2.10 (1 major older))
-- `mpi4py` -> `py314-mpi4py` (nearest same-program port: 4.1.2 vs py314-mpi4py 4.1.1 (same major, port older); siblings: py313-mpi4py, py312-mpi4py, py311-mpi4py, py310-mpi4py, py39-mpi4py, py-mpi4py)
+- `mpi4py` -> `py315-mpi4py` (nearest same-program port: 4.1.2 vs py315-mpi4py 4.1.2 (same major, port older); siblings: py314-mpi4py, py313-mpi4py, py312-mpi4py, py311-mpi4py, py310-mpi4py, py-mpi4py, py39-mpi4py)
 - `netaddr` -> `py315-netaddr` (nearest same-program port: 1.3.0 vs py315-netaddr 1.3.0 (same major, port older); siblings: py314-netaddr, py313-netaddr, py312-netaddr, py311-netaddr, py310-netaddr, py39-netaddr, py38-netaddr, py-netaddr)
 - `networkit` -> `py313-networkit` (nearest same-program port: 11.3 vs py313-networkit 11.2 (same major, port older); siblings: py312-networkit, py311-networkit, py310-networkit, py-networkit)
-- `nip4` -> `nip2` (nearest same-program port: 9.1.5 vs nip2 8.9.1 (1 major older))
+- `nip4` -> `nip2` (nearest same-program port: 9.2.3 vs nip2 8.9.1 (1 major older))
 - `nodeenv` -> `py315-nodeenv` (nearest same-program port: 1.12.0 vs py315-nodeenv 1.12.0 (same major, port older); siblings: py314-nodeenv, py313-nodeenv, py312-nodeenv, py311-nodeenv, py-nodeenv, py310-nodeenv, py39-nodeenv)
-- `openstackclient` -> `py314-openstackclient` (nearest same-program port: 10.6.0 vs py314-openstackclient 10.5.0 (same major, port older); siblings: py313-openstackclient, py312-openstackclient, py311-openstackclient, py-openstackclient)
+- `openstackclient` -> `py314-openstackclient` (nearest same-program port: 10.7.0 vs py314-openstackclient 10.5.0 (same major, port older); siblings: py313-openstackclient, py312-openstackclient, py311-openstackclient, py-openstackclient)
 - `pan` -> `pan2` (nearest same-program port: 0.165 vs pan2 0.161 (same major, port older))
 - `pillow` -> `py315-Pillow` (nearest same-program port: 13.0.0 vs py315-Pillow 13.0.0 (same major, port older); siblings: py314-Pillow, py313-Pillow, py312-Pillow, py311-Pillow, py-Pillow)
 - `py3cairo` -> `py315-cairo` (nearest same-program port: 1.29.2 vs py315-cairo 1.29.2 (same major, port older); siblings: py314-cairo, py313-cairo, py312-cairo, py311-cairo, py310-cairo, py-cairo, py39-cairo, py38-cairo, py37-cairo, py36-cairo, py35-cairo)
 - `pydantic` -> `py315-pydantic` (nearest same-program port: 2.14.4 vs py315-pydantic 2.14.4 (same major, port older); siblings: py314-pydantic, py313-pydantic, py312-pydantic, py311-pydantic, py310-pydantic, py-pydantic, py39-pydantic, py38-pydantic, py37-pydantic)
 - `pypy3.11` -> `pypy38` (nearest same-program port: 8.0.1 vs pypy38 7.3.9 (1 major older); siblings: pypy37, pypy36)
 - `pyqt-builder` -> `py315-pyqt-builder` (nearest same-program port: 1.21.0 vs py315-pyqt-builder 1.21.0 (same major, port older); siblings: py314-pyqt-builder, py313-pyqt-builder, py312-pyqt-builder, py311-pyqt-builder, py310-pyqt-builder, py-pyqt-builder, py39-pyqt-builder, py38-pyqt-builder, py37-pyqt-builder, py36-pyqt-builder, py35-pyqt-builder)
-- `pyside` -> `py314-pyside6` (nearest same-program port: 6.12.0 vs py314-pyside6 6.12.0 (same major, port older); siblings: py313-pyside6, py312-pyside6, py311-pyside6, py310-pyside6, py-pyside6, py39-pyside6)
+- `pyside` -> `py314-pyside6` (nearest same-program port: 6.12.1 vs py314-pyside6 6.12.1 (same major, port older); siblings: py313-pyside6, py312-pyside6, py311-pyside6, py310-pyside6, py-pyside6, py39-pyside6)
 - `pytest` -> `py315-pytest` (nearest same-program port: 9.2.0 vs py315-pytest 9.2.0 (same major, port older); siblings: py314-pytest, py313-pytest, py312-pytest, py311-pytest, py310-pytest, py-pytest)
 - `pythran` -> `py315-pythran` (nearest same-program port: 0.19.0 vs py315-pythran 0.19.0 (same major, port older); siblings: py314-pythran, py313-pythran, py312-pythran, py311-pythran, py310-pythran, py-pythran, py39-pythran, py38-pythran, py37-pythran)
 - `rasterio` -> `py315-rasterio` (nearest same-program port: 1.5.2 vs py315-rasterio 1.5.2 (same major, port older); siblings: py314-rasterio, py313-rasterio, py312-rasterio, py-rasterio, py311-rasterio, py310-rasterio, py39-rasterio, py38-rasterio)
@@ -50,15 +49,16 @@
 - `sqlparse` -> `py314-sqlparse` (nearest same-program port: 0.6.1 vs py314-sqlparse 0.5.3 (same major, port older); siblings: py313-sqlparse, py312-sqlparse, py311-sqlparse, py310-sqlparse, py39-sqlparse, py38-sqlparse, py-sqlparse, py37-sqlparse, py36-sqlparse, py35-sqlparse)
 - `tmuxp` -> `py314-tmuxp` (nearest same-program port: 1.84.0 vs py314-tmuxp 1.74.0 (same major, port older); siblings: py313-tmuxp, py312-tmuxp, py311-tmuxp, py310-tmuxp, py-tmuxp, py39-tmuxp, py38-tmuxp, py37-tmuxp, py36-tmuxp)
 - `torchvision` -> `py314-torchvision` (nearest same-program port: 0.29.2 vs py314-torchvision 0.25.0 (same major, port older); siblings: py313-torchvision, py312-torchvision, py311-torchvision, py310-torchvision, py-torchvision, py39-torchvision, py38-torchvision, py37-torchvision)
-- `tox` -> `py315-tox` (nearest same-program port: 4.67.17 vs py315-tox 4.67.15 (same major, port older); siblings: py314-tox, py313-tox, py312-tox, py311-tox, py-tox, py310-tox, py39-tox, py38-tox)
+- `tox` -> `py315-tox` (nearest same-program port: 4.67.21 vs py315-tox 4.67.15 (same major, port older); siblings: py314-tox, py313-tox, py312-tox, py311-tox, py-tox, py310-tox, py39-tox, py38-tox)
 - `uade` -> `uade2` (nearest same-program port: 3.05 vs uade2 2.13 (1 major older))
 - `uftp` -> `uftp3` (nearest same-program port: 5.0.4 vs uftp3 3.7.2 (2 majors older))
 - `uvicorn` -> `py315-uvicorn` (nearest same-program port: 0.55.0 vs py315-uvicorn 0.54.0 (same major, port older); siblings: py314-uvicorn, py313-uvicorn, py312-uvicorn, py311-uvicorn, py310-uvicorn, py-uvicorn, py39-uvicorn, py38-uvicorn)
-- `vte3` -> `vte` (nearest same-program port: 0.84.1 vs vte 0.82.3 (same major, port older))
+- `vte3` -> `vte` (nearest same-program port: 0.84.3 vs vte 0.82.3 (same major, port older))
+- `wireshark` -> `wireshark4` (nearest same-program port: 5.0.0 vs wireshark4 4.6.9 (1 major older))
 
 </details>
 
-<details><summary>Missing in macports (3179)</summary>
+<details><summary>Missing in macports (3191)</summary>
 
 - `abi-dumper`
 - `abi3audit`
@@ -118,6 +118,7 @@
 - `all-repos`
 - `all-smi`
 - `alloy-analyzer`
+- `alloydb-auth-proxy`
 - `allure`
 - `allureofthestars`
 - `alluxio`
@@ -259,13 +260,12 @@
 - `aws-sso-util`
 - `aws2-wrap`
 - `awscli-local`
-- `awsdac`
-- ... and 2979 more (see mappings/brew-formula-to-macports.csv)
+- ... and 2991 more (see mappings/brew-formula-to-macports.csv)
 
 </details>
 
 ## Homebrew casks -> MacPorts ports
-7867 source packages: 350 confident, 3 near-hit, 1131 need review, 6383 missing.
+7890 source packages: 350 confident, 3 near-hit, 1135 need review, 6402 missing.
 
 <details><summary>Near-hit suggestions (3)</summary>
 
@@ -275,7 +275,7 @@
 
 </details>
 
-<details><summary>Missing in macports (6383)</summary>
+<details><summary>Missing in macports (6402)</summary>
 
 - `0-ad`
 - `115browser`
@@ -477,12 +477,12 @@
 - `appvolume`
 - `appzapper`
 - `aptakube`
-- ... and 6183 more (see mappings/brew-cask-to-macports.csv)
+- ... and 6202 more (see mappings/brew-cask-to-macports.csv)
 
 </details>
 
 ## Homebrew formulae -> Fink packages
-8752 source packages: 1176 confident, 36 near-hit, 1448 need review, 6092 missing.
+8766 source packages: 1176 confident, 36 near-hit, 1450 need review, 6104 missing.
 
 <details><summary>Near-hit suggestions (36)</summary>
 
@@ -511,21 +511,21 @@
 - `log4cplus` -> `log4cplus1.1.7` (nearest same-program port: 2.2.1 vs log4cplus1.1.7 1.1.1 (1 major older))
 - `neon` -> `neon27` (nearest same-program port: 0.37.1 vs neon27 0.33.0 (same major, port older); siblings: neon26, neon25, neon24, neon23)
 - `nettle@3` -> `nettle4` (nearest same-program port: 3.10.2 vs nettle4 2.4 (1 major older))
-- `nip4` -> `nip2` (nearest same-program port: 9.1.5 vs nip2 8.2 (1 major older))
+- `nip4` -> `nip2` (nearest same-program port: 9.2.3 vs nip2 8.2 (1 major older))
 - `python@3.10` -> `python24` (nearest same-program port: 3.10.22 vs python24 2.4.4 (1 major older); siblings: python23, python22, python21)
 - `python@3.11` -> `python23` (nearest same-program port: 3.11.18 vs python23 2.3.5 (1 major older); siblings: python22, python21)
 - `python@3.12` -> `python22` (nearest same-program port: 3.12.16 vs python22 2.2.3 (1 major older); siblings: python21)
 - `python@3.13` -> `python21` (nearest same-program port: 3.13.18 vs python21 2.1.3 (1 major older))
 - `qt@5` -> `qt3` (nearest same-program port: 5.15.19 vs qt3 3.3.8 (2 majors older))
-- `samba` -> `samba3` (nearest same-program port: 4.25.1 vs samba3 3.6.25 (1 major older))
-- `sdl3` -> `sdl2` (nearest same-program port: 3.4.20 vs sdl2 2.32.10 (1 major older))
+- `samba` -> `samba3` (nearest same-program port: 4.25.2 vs samba3 3.6.25 (1 major older))
+- `sdl3` -> `sdl2` (nearest same-program port: 3.4.22 vs sdl2 2.32.10 (1 major older))
 - `tomcat@9` -> `tomcat8` (nearest same-program port: 9.0.124 vs tomcat8 8.0.53 (1 major older))
-- `vte3` -> `vte` (nearest same-program port: 0.84.1 vs vte 0.11.10 (same major, port older))
+- `vte3` -> `vte` (nearest same-program port: 0.84.3 vs vte 0.11.10 (same major, port older))
 - `yajl` -> `yajl1` (nearest same-program port: 2.1.0 vs yajl1 1.0.12 (1 major older))
 
 </details>
 
-<details><summary>Missing in fink (6092)</summary>
+<details><summary>Missing in fink (6104)</summary>
 
 - `aamath`
 - `ab-av1`
@@ -623,6 +623,7 @@
 - `all-repos`
 - `all-smi`
 - `alloy-analyzer`
+- `alloydb-auth-proxy`
 - `allure`
 - `allureofthestars`
 - `alluxio`
@@ -726,15 +727,14 @@
 - `aribb24`
 - `arjun`
 - `arkade`
-- `arm-linux-gnueabihf-binutils`
-- ... and 5892 more (see mappings/brew-formula-to-fink.csv)
+- ... and 5904 more (see mappings/brew-formula-to-fink.csv)
 
 </details>
 
 ## Homebrew casks -> Fink packages
-7867 source packages: 90 confident, 0 near-hit, 504 need review, 7273 missing.
+7890 source packages: 89 confident, 0 near-hit, 505 need review, 7296 missing.
 
-<details><summary>Missing in fink (7273)</summary>
+<details><summary>Missing in fink (7296)</summary>
 
 - `0-ad`
 - `010-editor`
@@ -936,17 +936,17 @@
 - `antigravity`
 - `antigravity-cli`
 - `antigravity-ide`
-- ... and 7073 more (see mappings/brew-cask-to-fink.csv)
+- ... and 7096 more (see mappings/brew-cask-to-fink.csv)
 
 </details>
 
 ## MacPorts ports -> Fink packages
-54101 source packages: 3089 confident, 62 near-hit, 5747 need review, 45203 missing.
+54153 source packages: 3091 confident, 62 near-hit, 5748 need review, 45252 missing.
 
 <details><summary>Near-hit suggestions (62)</summary>
 
 - `InsightToolkit` -> `insighttoolkit44` (nearest same-program port: 5.4.4 vs insighttoolkit44 4.4.1 (1 major older))
-- `SDL3` -> `sdl2` (nearest same-program port: 3.4.20 vs sdl2 2.32.10 (1 major older))
+- `SDL3` -> `sdl2` (nearest same-program port: 3.4.22 vs sdl2 2.32.10 (1 major older))
 - `audacious` -> `audacious2` (nearest same-program port: 4.6.2 vs audacious2 2.2 (2 majors older))
 - `botan2` -> `botan1.10` (nearest same-program port: 2.19.5 vs botan1.10 1.10.17 (1 major older))
 - `db53` -> `db43` (nearest same-program port: 5.3.28 vs db43 4.3.29 (1 major older); siblings: db42, db41, db4)
@@ -1010,7 +1010,7 @@
 
 </details>
 
-<details><summary>Missing in fink (45203)</summary>
+<details><summary>Missing in fink (45252)</summary>
 
 - `1password-cli`
 - `2048.c`
@@ -1212,12 +1212,12 @@
 - `OpenCSG`
 - `OpenCoarrays`
 - `OpenIPMI`
-- ... and 45003 more (see mappings/macports-to-fink.csv)
+- ... and 45052 more (see mappings/macports-to-fink.csv)
 
 </details>
 
 ## Fink packages -> MacPorts ports
-10241 source packages: 2058 confident, 108 near-hit, 2546 need review, 5529 missing.
+10242 source packages: 2058 confident, 108 near-hit, 2547 need review, 5529 missing.
 
 <details><summary>Near-hit suggestions (108)</summary>
 
@@ -1323,7 +1323,7 @@
 - `python24` -> `python315` (nearest same-program port: 2.4.4 vs python315 3.15.2 (1 major newer); siblings: python314, python313, python312, python311, python310, python39, python38, python37, python36, python35, python34, python33, python32)
 - `root4` -> `root6` (nearest same-program port: 4.04.02g vs root6 6.40.04 (2 majors newer))
 - `rpm5` -> `rpm54` (nearest same-program port: 5.0.3 vs rpm54 5.4.15 (same major, port newer))
-- `sdl2` -> `SDL3` (nearest same-program port: 2.32.10 vs SDL3 3.4.20 (1 major newer))
+- `sdl2` -> `SDL3` (nearest same-program port: 2.32.10 vs SDL3 3.4.22 (1 major newer))
 - `stunnel4` -> `stunnel` (nearest same-program port: 5.75 vs stunnel 5.82 (same major, port newer))
 - `t1lib5` -> `t1lib` (nearest same-program port: 5.1.1 vs t1lib 5.1.2 (same major, port newer))
 - `xerces-c31` -> `xercesc3` (nearest same-program port: 3.1.1 vs xercesc3 3.3.0 (same major, port newer))
@@ -1671,6 +1671,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `arpoison` (homebrew/formula -> arpoison): arpoison.net vs arpoison.sourceforge.net
 - `arpwatch` (macports/port -> arpwatch): ee.lbl.gov vs www-nrg.ee.lbl.gov
 - `arpwatch` (fink/package -> arpwatch): www-nrg.ee.lbl.gov vs ee.lbl.gov
+- `arti` (homebrew/formula -> arti): gitlab.torproject.org vs tpo.pages.torproject.net
 - `asciidoc` (homebrew/formula -> asciidoc): asciidoc-py.github.io vs methods.co.nz
 - `asciidoc` (macports/port -> asciidoc): asciidoc-py.github.io vs methods.co.nz
 - `asciidoc` (fink/package -> asciidoc): methods.co.nz vs asciidoc-py.github.io
@@ -2561,7 +2562,6 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `gq` (macports/port -> gq): web.archive.org vs diradmin.open-it.org
 - `gq` (fink/package -> gq): diradmin.open-it.org vs web.archive.org
 - `gradle-completion` (homebrew/formula -> gradle-completion): gradle.org vs github.com
-- `grads` (homebrew/cask -> grads): cola.gmu.edu vs grads.iges.org
 - `grads` (macports/port -> grads): cola.gmu.edu vs grads.iges.org
 - `grads` (fink/package -> grads): grads.iges.org vs cola.gmu.edu
 - `grafx` (homebrew/cask -> grafx2): pulkomandy.tk vs grafx2.chez.com
@@ -4510,6 +4510,7 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `wayland-protocols` (homebrew/formula -> wayland-protocols): wayland.freedesktop.org vs gitlab.freedesktop.org
 - `wcalc` (macports/port -> wcalc): wcalc.sourceforge.net vs w-calc.sourceforge.net
 - `wcalc` (fink/package -> wcalc): w-calc.sourceforge.net vs wcalc.sourceforge.net
+- `webfs` (homebrew/formula -> webfs): web.archive.org vs linux.bytesex.org
 - `websocketd` (homebrew/formula -> websocketd): websocketd.com vs github.com
 - `websocketpp` (homebrew/formula -> websocketpp): zaphoyd.com vs github.com
 - `weka` (homebrew/cask -> weka): ml.cms.waikato.ac.nz vs cs.waikato.ac.nz
@@ -4692,4 +4693,4 @@ and record verdicts in `curated/no_equivalent.yaml`.
 - `zstd` (homebrew/formula -> zstd): meta.github.io vs github.com
 - `zvbi` (homebrew/formula -> zvbi): github.com vs zapping.sourceforge.net
 
-3145 rows to review.
+3146 rows to review.
